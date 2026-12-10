@@ -1,8 +1,8 @@
 # Sauvage at Home: Bergamot-Pepper Ambroxan
 
-[![make.fun competition](https://make.fun/badge/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82.svg)](https://make.fun/c/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82)
-[![GitHub repo](https://img.shields.io/badge/GitHub-heruruben--hub%2Fsauvage--at--home--20261210-black?logo=github)](https://github.com/heruruben-hub/sauvage-at-home-20261210)
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun)
+[![make.fun · u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82](https://make.fun/badge/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82.svg)](https://make.fun/bounty/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82)
+[![rank](https://make.fun/badge/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82/heruruben-hub/sauvage-at-home-20261210/rank.svg)](https://make.fun/bounty/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82)
+[![reward](https://make.fun/badge/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82/heruruben-hub/sauvage-at-home-20261210/reward.svg)](https://make.fun/bounty/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82)
 
 Entry for the make.fun competition **Sauvage at Home: One DIY Recipe**
 (`u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82`).
